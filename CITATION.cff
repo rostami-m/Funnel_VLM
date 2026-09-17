@@ -1,16 +1,21 @@
 cff-version: 1.2.0
 message: "If you use this code or these logs, please cite the paper."
-title: "Cross-Modal Repair Transfer in Vision-Language Models"
+title: "One Locus, Two Doors: Where Vision-Language Models Forget, and a Locus-Aware Method that Retains Conflicting Skills"
 abstract: >-
-  A causal study of where a contested cross-modal readout lives in a vision-language
-  model. Repairing the language backbone transfers across modalities, while
-  modality-specific repairs at the vision encoder or connector recover only in-modality.
-  The dissociation holds across a 16x model-scale span, two stimulus types and two
-  connector families, and is accompanied by a full paper-versus-ledger verification of
-  every numeric cell.
+  Fine-tuning a deployed vision-language model (VLM) on a skill that contradicts one
+  it already has triggers catastrophic forgetting. We introduce Locus-Aware Routed
+  adapters (LARO), a continual-learning method that gives each new skill its own
+  low-rank adapter slot on the shared language backbone and routes each input to its
+  owning slot at inference. We show that conflict-driven forgetting funnels into the
+  shared language backbone, regardless of whether the conflicting skill was taught
+  through images or text, while a skill broken through one modality can be repaired
+  through the other when the fix sits on the backbone. LARO drives backward transfer
+  to zero across four VLM families, and the diagnosis replicates across six families,
+  a 2B-to-32B scale ladder, and real photographs.
 authors:
   - family-names: Rostami
     given-names: Mohammad
+    email: mrostami@seas.upenn.edu
 repository-code: "https://github.com/rostami-m/Funnel_VLM"
 license: MIT
 type: software
