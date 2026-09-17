@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these logs, please cite the paper."
+title: "Cross-Modal Repair Transfer in Vision-Language Models"
+abstract: >-
+  A causal study of where a contested cross-modal readout lives in a vision-language
+  model. Repairing the language backbone transfers across modalities, while
+  modality-specific repairs at the vision encoder or connector recover only in-modality.
+  The dissociation holds across a 16x model-scale span, two stimulus types and two
+  connector families, and is accompanied by a full paper-versus-ledger verification of
+  every numeric cell.
+authors:
+  - family-names: Rostami
+    given-names: Mohammad
+repository-code: "https://github.com/rostami-m/Funnel_VLM"
+license: MIT
+type: software
+keywords:
+  - vision-language models
+  - cross-modal transfer
+  - activation patching
+  - continual learning
+  - reproducibility

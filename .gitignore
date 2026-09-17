@@ -1,0 +1,45 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Staging area used during runs
+.stage/
+.smoke/
+
+# Launcher scratch
+runner/logs/
+runner/hosts.txt
+
+# Generated outputs
+derived/
+results*/
+figures/generated/
+_verify_report.json
+
+# Manuscript and audit material are maintained separately
+paper/
+runner/README.md
+PROVENANCE.md
+VERIFICATION_REPORT.md
+FAILCASES.md
+scripts/collect.sh
+scripts/verify.py
+scripts/verify_all_tables.py
+
+# LaTeX build products
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.bbl
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.synctex.gz
+
+# OS noise
+.DS_Store
+
+# Model weights and datasets are downloaded, never committed
+*.safetensors
+*.bin
+!data/*.parquet
